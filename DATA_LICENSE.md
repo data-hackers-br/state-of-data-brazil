@@ -30,7 +30,7 @@ Você pode copiar, redistribuir, adaptar e criar análises a partir dos dados, d
 | 2022    | `data/raw/2022/state_of_data_2022.csv`           | 10/out a 28/nov de 2022  | 4.271     | [datahackers/state-of-data-2022](https://www.kaggle.com/datasets/datahackers/state-of-data-2022) |
 | 2023    | `data/raw/2023/state_of_data_2023.csv`           | 16/out a 6/dez de 2023   | 5.293     | [datahackers/state-of-data-brazil-2023](https://www.kaggle.com/datasets/datahackers/state-of-data-brazil-2023) |
 | 2024/25 | `data/raw/2024-2025/state_of_data_2024_2025.csv` | 14/out a 18/dez de 2024  | 5.217     | [datahackers/state-of-data-brazil-20242025](https://www.kaggle.com/datasets/datahackers/state-of-data-brazil-20242025) |
-| 2025/26 | `data/raw/2025-2026/state_of_data_2025_2026.csv` | 20/out a 22/dez de 2025  | 3.495     | [datahackers/state-of-data-brazil-2025-2026](https://www.kaggle.com/datasets/datahackers/state-of-data-brazil-2025-2026) |
+| 2025/26 | `data/raw/2025-2026/state_of_data_2025_2026.csv` | 20/out a 22/dez de 2025  | 3.494     | [datahackers/state-of-data-brazil-2025-2026](https://www.kaggle.com/datasets/datahackers/state-of-data-brazil-2025-2026) |
 
 Os CSVs são idênticos aos publicados no Kaggle; só os nomes dos arquivos mudaram.
 Os dados foram anonimizados pela Data Hackers antes da publicação (alguns outliers

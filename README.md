@@ -16,7 +16,7 @@
 <div align="center">
 
 [![Kaggle: 6 datasets](https://img.shields.io/badge/Kaggle-6%20datasets-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/datahackers)
-[![Respostas: 22.686 somando 2019 a 2025/26](https://img.shields.io/badge/Respostas-22.686-1c5cab?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nd2hpdGUnPjxyZWN0IHg9JzMnIHk9JzEzJyB3aWR0aD0nNCcgaGVpZ2h0PSc4JyByeD0nMScvPjxyZWN0IHg9JzEwJyB5PSc4JyB3aWR0aD0nNCcgaGVpZ2h0PScxMycgcng9JzEnLz48cmVjdCB4PScxNycgeT0nMycgd2lkdGg9JzQnIGhlaWdodD0nMTgnIHJ4PScxJy8%2BPC9zdmc%2B&logoColor=white)](#-datasets-no-kaggle)
+[![Respostas: 22.685 somando 2019 a 2025/26](https://img.shields.io/badge/Respostas-22.685-1c5cab?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nd2hpdGUnPjxyZWN0IHg9JzMnIHk9JzEzJyB3aWR0aD0nNCcgaGVpZ2h0PSc4JyByeD0nMScvPjxyZWN0IHg9JzEwJyB5PSc4JyB3aWR0aD0nNCcgaGVpZ2h0PScxMycgcng9JzEnLz48cmVjdCB4PScxNycgeT0nMycgd2lkdGg9JzQnIGhlaWdodD0nMTgnIHJ4PScxJy8%2BPC9zdmc%2B&logoColor=white)](#-datasets-no-kaggle)
 [![Claude Code: skill](https://img.shields.io/badge/Claude%20Code-skill-d97757?style=flat-square&logo=claude&logoColor=white)](.claude/skills/state-of-data-analyst/SKILL.md)
 [![Dados: CC BY-NC-SA 4.0](https://img.shields.io/badge/Dados-CC%20BY--NC--SA%204.0-ef9421?style=flat-square&logo=creativecommons&logoColor=white)](#%EF%B8%8F-licença)
 [![Código: MIT](https://img.shields.io/badge/C%C3%B3digo-MIT-3da639?style=flat-square&logo=opensourceinitiative&logoColor=white)](LICENSE)
@@ -36,7 +36,7 @@ Brasil. Desde 2019, a pesquisa pergunta a milhares de profissionais sobre salár
 cargo, senioridade, formação, modelo de trabalho, tecnologias, uso de IA generativa e
 diversidade.
 
-Este repositório reúne **as 6 edições publicadas**, com 22.686 respostas somando todos os
+Este repositório reúne **as 6 edições publicadas**, com 22.685 respostas somando todos os
 anos, e as colunas **harmonizadas entre as edições**: a mesma pergunta pode ter nomes e opções diferentes em cada edição, e aqui isso
 já está resolvido. Junto vêm funções prontas para salário em faixas e correção pela
 inflação, e a skill **`/state-of-data-analyst`**, para quem quiser explorar os dados
@@ -123,10 +123,32 @@ de lá; só os nomes dos arquivos foram padronizados.
 | 2022 | 10/out a 28/nov de 2022 | 4.271 | [state-of-data-2022](https://www.kaggle.com/datasets/datahackers/state-of-data-2022) | [`data/raw/2022/`](data/raw/2022/) |
 | 2023 | 16/out a 6/dez de 2023 | 5.293 | [state-of-data-brazil-2023](https://www.kaggle.com/datasets/datahackers/state-of-data-brazil-2023) | [`data/raw/2023/`](data/raw/2023/) |
 | 2024/25 | 14/out a 18/dez de 2024 | 5.217 | [state-of-data-brazil-20242025](https://www.kaggle.com/datasets/datahackers/state-of-data-brazil-20242025) | [`data/raw/2024-2025/`](data/raw/2024-2025/) |
-| 2025/26 | 20/out a 22/dez de 2025 | 3.495 | [state-of-data-brazil-2025-2026](https://www.kaggle.com/datasets/datahackers/state-of-data-brazil-2025-2026) | [`data/raw/2025-2026/`](data/raw/2025-2026/) |
+| 2025/26 | 20/out a 22/dez de 2025 | 3.494 | [state-of-data-brazil-2025-2026](https://www.kaggle.com/datasets/datahackers/state-of-data-brazil-2025-2026) | [`data/raw/2025-2026/`](data/raw/2025-2026/) |
 
 Não houve edição em 2020. Cada edição é coletada no fim do ano e publicada no ano
 seguinte, daí os nomes "2024/25" e "2025/26".
+
+<details>
+<summary><strong>Correção da edição 2025/26 (dezembro de 2026)</strong></summary>
+<br />
+
+O dataset de 2025/26 foi republicado com correções. Se você baixou os dados antes disso,
+atualize a sua cópia. Os nomes e a ordem das 388 colunas não mudaram.
+
+| Coluna | Antes | Depois | Motivo |
+|---|--:|--:|---|
+| `4.a.1_atuacao_em_dados` = Ciência de Dados | 0 | 489 | Essas respostas apareciam como "Outra atuação" |
+| `4.a.1_atuacao_em_dados` = Outra atuação | 953 | 463 | Consequência da linha acima |
+| `8.a.12` (treina e aplica LLMs) marcada | 0 | 201 | A coluna estava zerada |
+| `4.g.7_Looker` marcada | 475 | 269 | Contava também o Looker Studio |
+| `4.c.2_R` marcada | 328 | 294 | Contava também outras linguagens, como Rust |
+| Estado e região do Acre em branco | 4 | 0 | 3 de residência e 1 de origem |
+| Respostas | 3.495 | 3.494 | Uma resposta estava duplicada |
+
+Respostas digitadas em campos abertos passaram a aparecer como "Outros", e a grafia dos
+países em `1.h_pais_onde_mora` foi padronizada.
+
+</details>
 
 ## 📊 Relatórios
 
@@ -434,7 +456,7 @@ bem-vindos.
 Open data from the **State of Data Brazil**, the largest survey of the data and AI job
 market in Brazil, run by [Data Hackers](https://datahackers.com.br) in partnership with
 [Bain & Company](https://www.bain.com) (since 2021). It covers 6 editions (2019 to 2025/26)
-and 22,686 responses summed across editions, with columns harmonized across editions. It ships with a
+and 22,685 responses summed across editions, with columns harmonized across editions. It ships with a
 [Claude Code](https://claude.com/claude-code) skill (`/state-of-data-analyst`) that
 answers questions across years. The skill handles salary bands, inflation adjustment
 (IPCA) and known data quirks. To use it, clone the repo, run `pip install -r requirements.txt`,

@@ -65,7 +65,7 @@ Todos os caminhos citados daqui em diante são relativos à `RAIZ`.
 | 2022    | `2022`      | `data/raw/2022/state_of_data_2022.csv`           | 4.271     |
 | 2023    | `2023`      | `data/raw/2023/state_of_data_2023.csv`           | 5.293     |
 | 2024/25 | `2024-2025` | `data/raw/2024-2025/state_of_data_2024_2025.csv` | 5.217     |
-| 2025/26 | `2025-2026` | `data/raw/2025-2026/state_of_data_2025_2026.csv` | 3.495     |
+| 2025/26 | `2025-2026` | `data/raw/2025-2026/state_of_data_2025_2026.csv` | 3.494     |
 
 Não existe edição 2020 (a pesquisa pulou esse ano).
 
