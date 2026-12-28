@@ -435,7 +435,7 @@ document.getElementById('ntotal').textContent = nf0.format(sum)+' respostas';
 (()=>{
   const ch=card('c-reg',{title:'Sudeste lidera; o Nordeste tem a menor mediana, R$ 8,8k',
     sub:'Mediana salarial por região onde a pessoa mora, 2025/26.',
-    note:'O Norte tem só 36 respostas com salário; trate esse valor como indicativo.',
+    note:'O Norte tem só 39 respostas com salário; trate esse valor como indicativo.',
     table:{head:['Região','Mediana','n'],rows:D.sal_reg.map(r=>[r.k,R(r.v),nf0.format(r.n)])}});
   hbars(ch,{items:D.sal_reg,fmt:R,tipName:'mediana'});
 })();

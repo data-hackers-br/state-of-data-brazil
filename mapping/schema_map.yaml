@@ -18,7 +18,7 @@ editions:
   "2022":      { label: "2022",    file: "data/raw/2022/state_of_data_2022.csv",            rows: 4271, fielded: "2022-10-10 a 2022-11-28", kaggle: "datahackers/state-of-data-2022" }
   "2023":      { label: "2023",    file: "data/raw/2023/state_of_data_2023.csv",            rows: 5293, fielded: "2023-10-16 a 2023-12-06", kaggle: "datahackers/state-of-data-brazil-2023" }
   "2024-2025": { label: "2024/25", file: "data/raw/2024-2025/state_of_data_2024_2025.csv",  rows: 5217, fielded: "2024-10-14 a 2024-12-18", kaggle: "datahackers/state-of-data-brazil-20242025" }
-  "2025-2026": { label: "2025/26", file: "data/raw/2025-2026/state_of_data_2025_2026.csv",  rows: 3495, fielded: "2025-10-20 a 2025-12-22", kaggle: "datahackers/state-of-data-brazil-2025-2026" }
+  "2025-2026": { label: "2025/26", file: "data/raw/2025-2026/state_of_data_2025_2026.csv",  rows: 3494, fielded: "2025-10-20 a 2025-12-22", kaggle: "datahackers/state-of-data-brazil-2025-2026" }
 
 fields:
   salario_faixa:
@@ -322,6 +322,7 @@ multiselect:
 methodology_notes:
   - "2019: faixa salarial termina em 'Acima de R$ 25.001' e não há pergunta de senioridade Jr/Pl/Sr. São comparáveis: gênero, situação de trabalho (desemprego), estado, região (com ressalva), formação, porte da empresa, cargo, tempo de experiência (em grupos) e as perguntas de múltipla escolha de linguagens, cloud e BI (rótulos convertidos para o formato de 2024/25)."
   - "2025/26: novo nível 'Especialista/Staff+' tira do grupo Sênior parte das pessoas mais experientes; para comparar Sênior com anos anteriores, some Sênior + Staff+."
+  - "2025/26: dataset corrigido em dezembro de 2026 (3.494 respostas; antes, 3.495). Mudaram '4.a.1_atuacao_em_dados' (Ciência de Dados estava em 'Outra atuação'), '8.a.12' (LLMs, estava zerada), '4.g.7_Looker' (somava Looker Studio), '4.c.2_R' (somava outras linguagens) e o estado do Acre. Respostas digitadas viraram 'Outros'. Análises dessas colunas feitas com a versão anterior precisam ser refeitas."
   - "2021: não há perguntas de cor/raça nem de PCD (começam em 2022)."
   - "Salário: valores em faixas; use mediana/quartis interpolados dentro da faixa (scripts/sod/stats.py). Para valores reais, use o IPCA de novembro de cada edição (data/reference/ipca_mensal.json)."
   - "Quem mora fora do Brasil ou trabalha para empresa estrangeira tem outro mercado salarial; separe esses grupos ao analisar salário."

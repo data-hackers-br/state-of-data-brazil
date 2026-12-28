@@ -225,7 +225,7 @@ const D = {
   "2022": 4271,
   "2023": 5293,
   "2024/25": 5217,
-  "2025/26": 3495
+  "2025/26": 3494
  },
  "sal_sen": {
   "Júnior": [
@@ -240,7 +240,7 @@ const D = {
    6970,
    6736,
    7221,
-   7461
+   7455
   ],
   "Sênior": [
    10646,
@@ -277,7 +277,7 @@ const D = {
    1044,
    1377,
    1359,
-   761
+   760
   ],
   "Sênior": [
    564,
@@ -306,7 +306,7 @@ const D = {
   "2022": 7536,
   "2023": 8323,
   "2024/25": 9697,
-  "2025/26": 10564
+  "2025/26": 10565
  },
  "sal_role": [
   {
@@ -330,8 +330,8 @@ const D = {
   {
    "role": "Cientista de Dados",
    "v2022": 8471,
-   "v2025": 11420,
-   "n": 420
+   "v2025": 11431,
+   "n": 419
   },
   {
    "role": "Eng. de Software / Dev",
@@ -371,7 +371,7 @@ const D = {
    97.9,
    101.1,
    100.2,
-   102.3
+   102.0
   ],
   "Sênior": [
    91.4,
@@ -401,7 +401,7 @@ const D = {
    288,
    336,
    363,
-   174
+   173
   ],
   "Sênior": [
    93,
@@ -431,8 +431,8 @@ const D = {
   },
   {
    "k": "CLT",
-   "v": 10422,
-   "n": 2279
+   "v": 10423,
+   "n": 2278
   },
   {
    "k": "Servidor público",
@@ -448,18 +448,18 @@ const D = {
  "sal_reg": [
   {
    "k": "Sudeste",
-   "v": 11048,
-   "n": 2023
+   "v": 11051,
+   "n": 2022
+  },
+  {
+   "k": "Norte",
+   "v": 10800,
+   "n": 39
   },
   {
    "k": "Centro-oeste",
    "v": 10000,
    "n": 221
-  },
-  {
-   "k": "Norte",
-   "v": 10000,
-   "n": 36
   },
   {
    "k": "Sul",
@@ -502,7 +502,7 @@ const D = {
    "Gestor": 21.5
   },
   "2025/26": {
-   "Júnior": 16.0,
+   "Júnior": 16.1,
    "Pleno": 24.0,
    "Sênior": 26.6,
    "Especialista/Staff+": 10.8,
@@ -536,7 +536,7 @@ const D = {
   },
   "2025/26": {
    "100% remoto": 39.7,
-   "Híbrido flexível": 19.5,
+   "Híbrido flexível": 19.6,
    "Híbrido com dias fixos": 20.0,
    "100% presencial": 20.8
   }
@@ -715,12 +715,12 @@ const D = {
    "_n": 3619
   },
   "2025/26": {
-   "Empresa paga": 42.4,
+   "Empresa paga": 42.3,
    "Paga do próprio bolso": 22.4,
    "Só IA de código": 11.3,
-   "Só gratuitas": 21.8,
+   "Só gratuitas": 21.9,
    "Não usa": 2.1,
-   "_n": 2106
+   "_n": 2105
   }
  },
  "ai_code": [
@@ -798,7 +798,7 @@ const D = {
    "Sul": 16.0,
    "Nordeste": 11.3,
    "Centro-oeste": 6.9,
-   "Norte": 1.4
+   "Norte": 1.5
   }
  },
  "fem_sen": {
@@ -811,7 +811,7 @@ const D = {
   },
   "2025/26": {
    "Júnior": 28.5,
-   "Pleno": 22.5,
+   "Pleno": 22.4,
    "Sênior": 20.9,
    "Especialista/Staff+": 20.2,
    "Gestor": 18.4
@@ -822,7 +822,7 @@ const D = {
    42.6,
    57.6,
    63.5,
-   62.0
+   61.9
   ],
   "negros_raca": [
    27.0,
@@ -834,7 +834,7 @@ const D = {
    1054,
    1270,
    1226,
-   768
+   767
   ],
   "n_b": [
    1330,
@@ -1073,7 +1073,7 @@ document.getElementById('ntotal').textContent = nf0.format(sum)+' respostas';
 (()=>{
   const ch=card('c-reg',{title:'Sudeste lidera; o Nordeste tem a menor mediana, R$ 8,8k',
     sub:'Mediana salarial por região onde a pessoa mora, 2025/26.',
-    note:'O Norte tem só 36 respostas com salário; trate esse valor como indicativo.',
+    note:'O Norte tem só 39 respostas com salário; trate esse valor como indicativo.',
     table:{head:['Região','Mediana','n'],rows:D.sal_reg.map(r=>[r.k,R(r.v),nf0.format(r.n)])}});
   hbars(ch,{items:D.sal_reg,fmt:R,tipName:'mediana'});
 })();

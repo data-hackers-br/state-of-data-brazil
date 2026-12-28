@@ -21,7 +21,7 @@ class TesteRadarIA(unittest.TestCase):
         esperado = {
             "2023": (8.5, 58.8),
             "2024/25": (14.8, 45.0),
-            "2025/26": (11.3, 21.8),
+            "2025/26": (11.3, 21.9),
         }
         for ano, (codigo, gratuitas) in esperado.items():
             with self.subTest(ano=ano):
@@ -33,7 +33,7 @@ class TesteRadarIA(unittest.TestCase):
         esperado = {
             "2023": (6.3, 6.7, 19.7, 3772),
             "2024/25": (19.2, 14.4, 6.5, 3619),
-            "2025/26": (42.4, 22.4, 2.1, 2106),
+            "2025/26": (42.3, 22.4, 2.1, 2105),
         }
         for ano, valores in esperado.items():
             with self.subTest(ano=ano):
